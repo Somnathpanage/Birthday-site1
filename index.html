@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1" />
+  <title>Happy Birthday ❤️</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Intro gate so mobile allows playback -->
+  <div id="gate" class="gate">
+    <div class="gate-card">
+      <div class="emoji">🎉</div>
+      <h1 id="introTitle">Happy Birthday</h1>
+      <p id="introSub">Tap to open your surprise with music 🎶</p>
+      <button id="startBtn" class="cta">Tap to Begin ▶</button>
+    </div>
+  </div>
+
+  <!-- Main app -->
+  <main id="app" class="hidden">
+    <div class="frame">
+      <div id="overlay" class="overlay">
+        <div id="bigText" class="bigText"></div>
+      </div>
+
+      <div class="photoWrap">
+        <img id="photoA" class="photo active" src="assets/p1.jpg" alt="photo" />
+        <img id="photoB" class="photo" src="assets/p2.jpg" alt="photo" />
+      </div>
+
+      <!-- small controls (optional) -->
+      <div class="controls">
+        <button id="playPause" class="smallBtn">Pause ⏸</button>
+        <button id="replay" class="smallBtn">Replay 🔁</button>
+      </div>
+    </div>
+  </main>
+
+  <audio id="bg" preload="auto" src="assets/song.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
